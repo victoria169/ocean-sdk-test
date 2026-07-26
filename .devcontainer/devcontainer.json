@@ -1,1 +1,13 @@
-
+{
+  "name": "D-Wave Ocean Development",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install --upgrade pip && pip install dwave-ocean-sdk dwave-samplers dwave-pytorch-plugin",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    }
+  }
+}
