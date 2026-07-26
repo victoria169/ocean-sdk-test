@@ -1,3 +1,5 @@
 dwave-ocean-sdk
 dwave-samplers
 dimod
+torch
+dwave-pytorch-plugin
